@@ -1,5 +1,3 @@
-# FAQ
-
 ## How does it work?
 The original project can be found [here](https://github.com/bytedance/piano_transcription). Their model was translated to CoreML Model, which is then used in this App.
 
